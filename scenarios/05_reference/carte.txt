@@ -1,0 +1,21 @@
+50 20
+##################################################
+#>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>v#
+C^SvSSvSSvSSvSSvSSv#Sv#SvSSvSSvSSvSSvSSvSSvSSvSSv#
+#^SvSSvSSvS#vSSvSSvSSvSSvSSvSSvSSvSSv#SvSSvSSv#Sv#
+#^SvS#vSSvSSvSSvSSvSSvSSvSSvSSvSSvS#vSSvSSvS#vSSv#
+C^SvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSv#
+#^SvSSvSSvSSvSSvSSvSSvSSvSSvS#vSSvSSvSSv#SvSSvSSv#
+#^SvSSvSSv#SvSSvSSvSSvSSvSSvSSvS#vSSvSSvS#vSSvSSv#
+C^SvSSvSSvSSvSSvSSv#SvSSvSSv#SvSSvSSvSSvSSvSSvSSv#
+#^SvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSv#SvSSv#
+#^SvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSv#
+C^SvSSvSSvSSvSSvSSv#SvSSvSSvSSv#SvSSvSSvSSvSSvSSv#
+#^SvS#v#SvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSv#
+#^#vSSvSSvSSvSSvSSvSSvSSvSSv#SvSSvSSvSSvSSvSSvSSv#
+C^SvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSvSSv#
+#^SvS#vSSvSSv#SvSSv#SvSSvSSvSSvSSvSSvSSvSSvSSvSSv#
+#^SvSSvSSvSSvSSvSSvSSvSSvSSvSSvS#vSSvSSv#SvSSvSSv#
+#^SvSSvSSvSSvS#vSSvSSvSSvSSvS#vSSvSSvSSvSSvSSv#Sv#
+#^<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<#
+#######P##########P##########P##########P#########
